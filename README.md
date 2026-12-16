@@ -1,2 +1,2 @@
 # PHP_CRUD
-This is basic operation in PHP myAdmin database
+Php crud are necessary for database connection and back end development.
